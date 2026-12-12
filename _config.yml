@@ -1,0 +1,26 @@
+title: "SLC2A10 Variants in Arterial Tortuosity Syndrome: ClinVar–gnomAD Concordance"
+author: Amanda Reke
+copyright: "2026"
+
+# Notebooks are committed with their outputs, so the book does not re-run them on build
+# (the ClinVar download is about 459 MB). To rerun everything, change "off" to "force".
+execute:
+  execute_notebooks: "off"
+
+html:
+  use_issues_button: false
+  use_repository_button: false
+  use_edit_page_button: false
+
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - dollarmath
+    - colon_fence
+
+# Keep repository housekeeping files out of the book
+exclude_patterns:
+  - README.md
+  - data/README.md
+  - _build
+  - .github
