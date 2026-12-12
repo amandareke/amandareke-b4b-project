@@ -2,7 +2,7 @@
 
 BIOL 8166 Bioinformatics for Biologists, University of Nebraska at Omaha. Course project final report (Phase 4) by Amanda Reke.
 
-**Published book:** https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPOSITORY-NAME/  *(replace with the live URL once GitHub Pages is enabled)*
+**Published book:** https://amandareke.github.io/amandareke-b4b-project/  *(replace with the live URL once GitHub Pages is enabled)*
 
 ## What this is
 A Jupyter Book that asks whether ClinVar pathogenic/likely pathogenic *SLC2A10* variants have lower gnomAD v4.1 allele frequencies than benign/likely benign variants (one-sided Mann-Whitney U test), and whether the result survives removal of frequency-driven benign calls. Code and text sit together: Methods and Results are notebooks that run the whole analysis.
